@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Thierry Rojo Razatovo</title>
+<meta name="description" content="Portfolio de Thierry Rojo Razatovo, montage vidéo et design graphique : publicités facecam, podcasts et Shorts, vidéos YouTube, animations et visuels.">
+<meta property="og:title" content="Portfolio Thierry Rojo Razatovo">
+<meta property="og:description" content="Publicités facecam, podcasts et Shorts, vidéos YouTube, animations et visuels.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://timekrea.github.io/">
+<meta property="og:image" content="https://timekrea.github.io/logo.png">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#04132f;--bg2:#0a2049;--ink:#fff;--mute:#b9c6de;--cy:#ffcf55;--mg:#f0ae1c;--line:#2a4678}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,"Avenir Next",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--cy)}
+h1,h2,h3{font-family:Figtree,"Avenir Next",sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,5.5vw,56px);font-weight:600}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:600;margin-bottom:10px}
+h3{font-size:20px;font-weight:600;margin:30px 0 14px}
+p{margin:0 0 12px;max-width:68ch}
+.band{padding-block:clamp(36px,5vw,64px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.alt{background:var(--bg2)}
+nav{position:sticky;top:0;z-index:5;background:rgba(4,19,47,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .in{display:flex;gap:22px;align-items:center;padding:14px max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+nav .in::-webkit-scrollbar{display:none}
+nav .in>*{flex:none}
+nav img{width:40px;height:40px;margin-right:-10px;clip-path:circle(49.7%)}nav b{font-family:Figtree,"Avenir Next",sans-serif;font-size:18px;margin-right:auto}
+nav a{color:var(--mute);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--ink)}
+.hero{background:var(--bg);position:relative}.wave{display:block;width:100%;height:clamp(34px,5vw,70px);background:var(--bg)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.role{text-wrap:balance;color:var(--cy);font-weight:600;font-size:19px;margin:14px 0 18px}
+.lead{font-size:18px;color:#dbe4f5}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin:26px 0}
+.facts div{font-size:15px;color:var(--mute);max-width:34ch}
+.facts strong{display:block;font-family:Figtree,"Avenir Next",sans-serif;font-size:40px;line-height:1;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--mg);color:#04132f;font-weight:600;text-decoration:none;margin:0 10px 10px 0}
+.btn.o{background:transparent;border:1px solid var(--cy);color:var(--cy)}
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;transform:rotate(-2deg)}
+.mosaic img{border-radius:8px;aspect-ratio:9/16;object-fit:cover;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.mosaic img:nth-child(2n){transform:translateY(22px)}
+.intro{color:var(--mute);font-size:17px;margin-bottom:24px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.tags span{font-size:13px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);color:#dbe4f5}
+.row{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:18px}
+.row.h{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.vid,.dv{margin:0;text-decoration:none;color:var(--ink);display:block}
+.vid video,.dv .th{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;background:#0a2049;display:block}
+.h .vid video,.h .dv .th{aspect-ratio:16/9}
+.dv .th{position:relative;overflow:hidden}
+.dv .th img{width:100%;height:100%;object-fit:cover;transition:transform .2s}
+.dv:hover .th img{transform:scale(1.04)}
+.dv .th::after{content:"";position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:#f0ae1c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l9 5-9 5z' fill='%2304132f'/%3E%3C/svg%3E") center/26px no-repeat}
+.dv .th.none{display:grid;place-items:center;background:#12336b;font-family:Figtree,"Avenir Next",sans-serif;font-size:20px;padding:12px;text-align:center}
+.vid figcaption,.dv span{display:block;margin-top:8px;font-size:15px;line-height:1.35}
+.vid small,.dv small{display:block;color:var(--mute);font-size:13px}
+.folders{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.folders a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:10px;border:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:15px;background:var(--bg)}
+.folders a:hover{border-color:var(--cy)}
+.folders a b{color:var(--cy);margin-right:8px}
+.flow{display:grid;grid-template-columns:minmax(0,1.6fr) auto minmax(0,1fr) auto minmax(0,1.2fr);gap:14px;align-items:center;margin:8px 0 30px}
+.flow .arr{font-size:28px;color:var(--mg);text-align:center}
+.flow .box{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px}
+.flow .box b{display:block;font-family:Figtree,"Avenir Next",sans-serif;margin:8px 0 2px}
+.flow .box span{font-size:13px;color:var(--mute)}
+.flow img{border-radius:8px;width:100%}
+.tl{display:flex;height:34px;border-radius:8px;overflow:hidden;background:#12336b}
+.tl i{flex:1;border-right:1px solid var(--bg)}
+.tl i.k{background:var(--mg)}
+.mini{display:flex;gap:6px}
+.mini img{width:31%;aspect-ratio:9/16;object-fit:cover}
+.split{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;margin-bottom:28px}
+.phone{position:relative;max-width:230px;margin:0 auto;border:6px solid #f0ae1c;border-radius:28px;overflow:hidden}
+.phone img{aspect-ratio:9/16;object-fit:cover;width:100%}
+.lab{position:absolute;left:8px;right:8px;font-size:12px;font-weight:600;padding:4px 8px;border-radius:6px;background:rgba(4,19,47,.92);color:var(--cy)}
+.checks{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+.checks li{padding-left:26px;position:relative}
+.checks li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:3px;background:var(--mg)}
+.vrx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:30px}
+.vrx .strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.vrx .strip img{border-radius:8px;aspect-ratio:16/9;object-fit:cover}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--cy);min-height:32px}
+details ul{margin:8px 0 0;padding-left:18px;font-size:14px}
+.gal{columns:4 220px;column-gap:14px}
+.gal a{display:block;break-inside:avoid;margin-bottom:14px;text-decoration:none;color:var(--mute);font-size:13px}
+.gal img{border-radius:10px;width:100%;margin-bottom:6px;transition:transform .2s}
+.gal a:hover img{transform:scale(1.02)}
+.more{margin:34px 0 0;padding-top:20px;border-top:1px solid var(--line);color:var(--mute);font-style:italic;max-width:none}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.tools div{border-left:3px solid var(--mg);padding-left:14px}
+.tools b{display:block}
+.tools span{font-size:14px;color:var(--mute)}
+.contact{background:#0a2049}
+.contact dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;font-size:17px}
+.contact dt{color:#ffcf55}
+.contact dd{margin:0}
+h2{display:flex;align-items:center;gap:14px}h2 svg{flex:none;width:44px;height:44px;padding:10px;border-radius:50%;background:#f0ae1c;color:#04132f;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.foot{display:block;width:100%;height:auto}
+@media(max-width:820px){.hero .in,.split,.vrx{grid-template-columns:minmax(0,1fr)}.mosaic{transform:none}.flow{grid-template-columns:minmax(0,1fr)}.flow .arr{transform:rotate(90deg)}}
+.une{max-width:836px;margin-bottom:28px}.une .vid video{aspect-ratio:16/9}.une .vid+.vid{margin-top:26px}
+.best{display:grid;grid-template-columns:repeat(3,minmax(0,260px));gap:28px}
+@media(max-width:600px){
+.row:not(.h){grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+.gal{columns:2;column-gap:12px}
+.best{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.best>*{flex:0 0 68%;scroll-snap-align:start}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dv .th img,.gal img{transition:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="in">
+  <img src="logo.png" alt="TimeKrea"><b>Thierry Rojo Razatovo</b>
+  <a href="#selection">Sélection</a>
+  <a href="#pubs">Pubs facecam</a>
+  <a href="#podcast">Podcast</a>
+  <a href="#courtes">Vidéos courtes</a>
+  <a href="#longues">Vidéos longues</a>
+  <a href="#animation">Animation</a>
+  <a href="#design">Design</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<header class="band hero"><div class="in">
+  <div>
+    <h1>Thierry Rojo Razatovo</h1>
+    <p class="role">Monteur vidéo et designer graphique, création de contenu IA</p>
+    <p class="lead">Je transforme vos idées en vidéos et en visuels qui retiennent l'attention : publicités facecam, podcasts et Shorts, contenus YouTube, animations. Un travail soigné, à l'écoute de vos objectifs, avec l'IA comme alliée pour livrer vite sans rien céder sur la qualité.</p>
+    <div class="facts">
+      <div><strong>Depuis 2021</strong>monteur vidéo professionnel</div>
+    </div>
+    <a class="btn" href="#selection">Voir mes réalisations</a>
+    <a class="btn o" href="https://drive.google.com/drive/folders/182gmkWObAEu0F7vOuM9GF3ccKFC6GULI" target="_blank" rel="noopener">Tout le portfolio sur Drive</a>
+  </div>
+  <div class="mosaic" id="mosaic"></div>
+</div></header>
+<svg class="wave" viewBox="0 0 210 17" preserveAspectRatio="none" aria-hidden="true"><path d="M0 9.5C45 18 85 14 125 8S185 2 210 6V7.2C185 3.6 165 5 125 10S45 20 0 11.5z" fill="#f0ae1c"/><path d="M0 7C50 15 90 11 130 6S190 1 210 3.5" fill="none" stroke="#ffd976" stroke-width=".3"/></svg>
+
+<section class="band" id="selection"><div class="in">
+  <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM19 15l.9 2.300 2.100.7-2.100.8L19 21l-.8-2.200-2.200-.8 2.200-.7z"/></svg>Ma sélection</h2>
+  <p class="intro">Cinq vidéos pour découvrir mon travail : une vidéo économie animée, une vidéo voyage avec carte animée, une publicité, un Short de podcast et un format pour les réseaux.</p>
+  <div class="une" id="r-une"></div>
+  <div class="best" id="r-best"></div>
+</div></section>
+
+<section class="band alt" id="pubs"><div class="in">
+  <h2><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.500" width="10" height="19" rx="2"/><path d="M11 9l3.500 2.500L11 14zM11 18.500h2"/></svg>Publicités facecam et sous-titrage</h2>
+  <div class="split">
+    <div class="phone">
+      <img src="hook.jpg" alt="Publicité facecam de face, sous-titrée">
+      <span class="lab" style="top:10px">Accroche dès la 1re seconde</span>
+      <span class="lab" style="top:75%">Sous-titres mot à mot</span>
+      <span class="lab" style="bottom:10px">Appel à l'action en fin</span>
+    </div>
+    <div>
+      <p class="intro" style="margin-bottom:6px">Pubs verticales face caméra pour Meta, TikTok et YouTube Shorts : le client parle, je rends son message clair, rythmé et prêt à convertir.</p>
+      <ul class="checks">
+        <li>Dérushage, suppression des blancs et des hésitations</li>
+        <li>Sous-titres dynamiques calés mot à mot, mots-clés en valeur</li>
+        <li>Plusieurs accroches (hooks) et appels à l'action par pub, pour les tests A/B</li>
+        <li>Zooms, B-roll, musique, sound design et mixage de la voix</li>
+      </ul>
+    </div>
+  </div>
+  <div class="row" id="r-pubs"></div>
+  <div class="folders" id="f-pubs"></div>
+</div></section>
+
+<section class="band" id="podcast"><div class="in">
+  <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12h-9l-5 4.500V16H3zM7.500 8.500h9M7.500 11.500h6"/></svg>Montage podcast et extraction de Shorts</h2>
+  <p class="intro">Montage d'un podcast vidéo filmé en 4K, puis découpage des meilleurs passages en Shorts verticaux sous-titrés.</p>
+  <div class="flow">
+    <div class="box"><img src="img/p-podcast-extrait.jpg" alt="Plan large du podcast"><b>Podcast 4K</b><span>3 parties, environ 38 min de montage</span></div>
+    <div class="arr">→</div>
+    <div class="box"><div class="tl"><i></i><i class="k"></i><i></i><i></i><i class="k"></i><i></i><i class="k"></i><i></i><i></i><i class="k"></i><i></i></div><b>Repérage des punchlines</b><span>Les moments forts qui tiennent seuls</span></div>
+    <div class="arr">→</div>
+    <div class="box"><div class="mini"><img src="img/p-pod-short-1.jpg" alt=""><img src="img/p-pod-short-3.jpg" alt=""><img src="img/p-pod-short-punch.jpg" alt=""></div><b>Shorts de 60 à 80 s</b><span>Recadrage 9:16, sous-titres, musique</span></div>
+  </div>
+  <div class="row" id="r-podcast"></div>
+  <div class="folders" id="f-podcast"></div>
+</div></section>
+
+<section class="band alt" id="courtes"><div class="in">
+  <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>Vidéos courtes pour les réseaux</h2>
+  <p class="intro">Formats verticaux pour Instagram, TikTok et YouTube Shorts : contenus éducatifs, actu, templates de séries et teasers.</p>
+  <div class="row" id="r-courtes"></div>
+  <div class="folders" id="f-courtes"></div>
+</div></section>
+
+<section class="band" id="longues"><div class="in">
+  <h2><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M10.500 7.500l4 2.500-4 2.500z"/></svg>Vidéos longues YouTube</h2>
+  <p class="intro">Vidéos explicatives, VSL d'entreprise, actualité tech et tutoriels : script, montage, habillage, sous-titres et miniatures.</p>
+  <div class="row h" id="r-longues"></div>
+  <div class="folders" id="f-longues"></div>
+  <div class="vrx">
+    <div>
+      <h3 style="margin-top:0">Chaîne YouTube VRXperience</h3>
+      <p style="color:var(--mute);font-size:15px">Gestion complète d'une chaîne dédiée à la réalité virtuelle : identité visuelle (logo, bannière), direction artistique des miniatures, production et montage des vidéos.</p>
+      <a class="btn o" style="min-height:38px" href="https://www.youtube.com/@RealiteVirtuelle" target="_blank" rel="noopener">Voir la chaîne</a>    </div>
+    <div class="strip" id="vrxstrip"></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="animation"><div class="in">
+  <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18v10H3zM3 10l-.5-4L20 3l.6 3.500zM8 5.200l2 4M13.500 4.200l2 4"/></svg>Animation et événementiel</h2>
+  <p class="intro">Vidéos d'animation, teaser produit et réels tournés lors d'événements.</p>
+  <div class="row" id="r-anim"></div>
+</div></section>
+
+<section class="band" id="design"><div class="in">
+  <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19zM13.500 6.500l4 4"/></svg>Design graphique</h2>
+  <p class="intro">Bannières publicitaires, logos, miniatures YouTube, posts LinkedIn et visuels pour les réseaux.</p>
+  <div class="gal" id="gal"></div>
+  <div class="folders" id="f-design"></div>
+  <p class="more">Ce portfolio n'en présente qu'une sélection. Merci de votre visite.</p>
+</div></section>
+
+<section class="band alt" id="outils"><div class="in">
+  <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>Outils</h2>
+  <div class="tools" id="tools"></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="in">
+  <h2><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>Travaillons ensemble</h2>
+  <p class="lead" style="margin-bottom:22px">Disponible immédiatement en freelance et en télétravail, pour du montage vidéo, du design graphique et de la création de contenu IA.</p>
+  <dl>
+    <dt>E-mail</dt><dd><a href="mailto:timekrea@gmail.com" style="color:#fff">timekrea@gmail.com</a><br><a href="mailto:thierryrojo07@gmail.com" style="color:#fff">thierryrojo07@gmail.com</a></dd>
+    <dt>Téléphone</dt><dd><a href="tel:+261341927695" style="color:#fff">+261 34 19 276 95</a></dd>
+    <dt>WhatsApp</dt><dd><a href="https://wa.me/261341927695" target="_blank" rel="noopener" style="color:#fff">+261 34 19 276 95</a></dd>
+    <dt>Lieu</dt><dd>Antananarivo, Madagascar</dd>
+  </dl>
+</div></section>
+
+<svg class="foot" viewBox="0 0 210 23" aria-hidden="true"><rect width="210" height="23" fill="#04132f"/><rect width="210" height=".5" fill="#f0ae1c"/>
+<rect x="18" y="3.4" width="30" height="4.600" rx=".8" fill="#f0ae1c"/><rect x="49" y="3.4" width="18" height="4.600" rx=".8" fill="#ffd976"/><rect x="68" y="3.4" width="40" height="4.600" rx=".8" fill="#1d4685"/><rect x="109" y="3.4" width="24" height="4.600" rx=".8" fill="#f0ae1c"/><rect x="134" y="3.4" width="33" height="4.600" rx=".8" fill="#1d4685"/><rect x="168" y="3.4" width="24" height="4.600" rx=".8" fill="#ffd976"/>
+<rect x="30" y="9" width="26" height="4.600" rx=".8" fill="#1d4685"/><rect x="62" y="9" width="34" height="4.600" rx=".8" fill="#c98a0c"/><rect x="112" y="9" width="42" height="4.600" rx=".8" fill="#ffd976"/><rect x="160" y="9" width="20" height="4.600" rx=".8" fill="#c98a0c"/>
+<g stroke="#5f8fd6" stroke-width=".6" stroke-linecap="round"><path d="M18.00 16.72v1.77"/><path d="M19.24 17.03v1.14"/><path d="M20.48 16.13v2.94"/><path d="M21.72 17.17v0.86"/><path d="M22.96 16.34v2.53"/><path d="M24.20 16.64v1.92"/><path d="M25.44 17.20v0.81"/><path d="M26.68 16.39v2.43"/><path d="M27.92 17.23v0.73"/><path d="M29.16 16.52v2.16"/><path d="M30.40 17.17v0.85"/><path d="M31.64 17.14v0.93"/><path d="M32.88 16.54v2.13"/><path d="M34.12 15.81v3.58"/><path d="M35.36 17.08v1.05"/><path d="M36.60 16.90v1.40"/><path d="M37.84 16.17v2.86"/><path d="M39.08 15.59v4.01"/><path d="M40.32 16.26v2.68"/><path d="M41.56 16.59v2.03"/><path d="M42.80 15.54v4.11"/><path d="M44.04 17.22v0.77"/><path d="M45.28 15.75v3.69"/><path d="M46.52 16.78v1.64"/><path d="M47.76 17.04v1.12"/><path d="M49.00 17.09v1.02"/><path d="M50.24 16.74v1.71"/><path d="M51.48 15.83v3.54"/><path d="M52.72 16.97v1.25"/><path d="M53.96 16.25v2.69"/><path d="M55.20 16.15v2.90"/><path d="M56.44 16.63v1.94"/><path d="M57.68 16.31v2.57"/><path d="M58.92 17.19v0.83"/><path d="M60.16 17.19v0.81"/><path d="M61.40 16.93v1.34"/><path d="M62.64 16.08v3.05"/><path d="M63.88 16.53v2.14"/><path d="M65.12 16.73v1.73"/><path d="M66.36 16.25v2.71"/><path d="M67.60 16.48v2.23"/><path d="M68.84 16.76v1.68"/><path d="M70.08 15.87v3.46"/><path d="M71.32 16.04v3.12"/><path d="M72.56 16.86v1.48"/><path d="M73.80 16.27v2.67"/><path d="M75.04 16.35v2.49"/><path d="M76.28 15.72v3.75"/><path d="M77.52 15.99v3.23"/><path d="M78.76 16.78v1.64"/><path d="M80.00 15.54v4.13"/><path d="M81.24 17.09v1.03"/><path d="M82.48 16.55v2.11"/><path d="M83.72 15.94v3.33"/><path d="M84.96 17.03v1.15"/><path d="M86.20 16.42v2.36"/><path d="M87.44 17.23v0.74"/><path d="M88.68 16.10v3.01"/><path d="M89.92 15.92v3.35"/><path d="M91.16 16.27v2.66"/><path d="M92.40 15.72v3.75"/><path d="M93.64 16.74v1.73"/><path d="M94.88 16.05v3.10"/><path d="M96.12 16.23v2.74"/><path d="M97.36 16.26v2.69"/><path d="M98.60 16.48v2.24"/><path d="M99.84 15.79v3.62"/><path d="M101.08 15.60v4.00"/><path d="M102.32 16.45v2.31"/><path d="M103.56 16.10v2.99"/><path d="M104.80 17.19v0.82"/><path d="M106.04 16.04v3.13"/><path d="M107.28 16.14v2.93"/><path d="M108.52 15.51v4.18"/><path d="M109.76 15.82v3.56"/><path d="M111.00 16.79v1.62"/><path d="M112.24 16.61v1.99"/><path d="M113.48 16.10v3.01"/><path d="M114.72 17.26v0.68"/><path d="M115.96 16.47v2.26"/><path d="M117.20 17.00v1.20"/><path d="M118.44 17.09v1.02"/><path d="M119.68 17.19v0.81"/><path d="M120.92 15.92v3.37"/><path d="M122.16 17.07v1.07"/><path d="M123.40 16.85v1.49"/><path d="M124.64 16.60v2.01"/><path d="M125.88 15.73v3.74"/><path d="M127.12 17.15v0.89"/><path d="M128.36 16.49v2.22"/><path d="M129.60 16.31v2.58"/><path d="M130.84 15.71v3.78"/><path d="M132.08 15.83v3.55"/><path d="M133.32 15.74v3.71"/><path d="M134.56 16.80v1.60"/><path d="M135.80 16.55v2.10"/><path d="M137.04 16.65v1.89"/><path d="M138.28 15.71v3.78"/><path d="M139.52 15.58v4.05"/><path d="M140.76 17.03v1.14"/><path d="M142.00 16.98v1.23"/><path d="M143.24 16.88v1.44"/><path d="M144.48 16.88v1.44"/><path d="M145.72 16.43v2.35"/><path d="M146.96 16.24v2.72"/><path d="M148.20 16.83v1.55"/><path d="M149.44 17.29v0.61"/><path d="M150.68 16.55v2.11"/><path d="M151.92 16.64v1.93"/><path d="M153.16 16.28v2.64"/><path d="M154.40 15.58v4.03"/><path d="M155.64 16.06v3.09"/><path d="M156.88 16.37v2.46"/><path d="M158.12 16.19v2.82"/><path d="M159.36 16.08v3.03"/><path d="M160.60 17.20v0.79"/><path d="M161.84 15.68v3.84"/><path d="M163.08 15.90v3.41"/><path d="M164.32 15.73v3.75"/><path d="M165.56 15.86v3.47"/><path d="M166.80 16.59v2.01"/><path d="M168.04 16.58v2.04"/><path d="M169.28 17.11v0.97"/><path d="M170.52 16.16v2.88"/><path d="M171.76 17.19v0.82"/><path d="M173.00 17.18v0.84"/><path d="M174.24 16.92v1.35"/><path d="M175.48 17.01v1.18"/><path d="M176.72 16.69v1.82"/><path d="M177.96 17.21v0.79"/><path d="M179.20 17.30v0.60"/><path d="M180.44 17.03v1.14"/><path d="M181.68 17.12v0.97"/><path d="M182.92 16.65v1.91"/><path d="M184.16 17.25v0.69"/><path d="M185.40 15.73v3.75"/><path d="M186.64 16.19v2.81"/><path d="M187.88 17.03v1.13"/><path d="M189.12 16.85v1.51"/><path d="M190.36 16.67v1.85"/><path d="M191.60 16.64v1.91"/></g>
+<path d="M104 1.500v20" stroke="#fff" stroke-width=".5"/><path d="M102.300 1h3.400v1.800L104 4.600l-1.700-1.800z" fill="#fff"/></svg>
+
+<script>
+{
+const F=id=>`https://drive.google.com/file/d/${id}/view`;
+const D=id=>`https://drive.google.com/drive/folders/${id}`;
+const fmt=d=>`${Math.floor(d/60)}:${String(Math.round(d%60)).padStart(2,'0')}`;
+const $=id=>document.getElementById(id);
+
+// Vidéo jouée dans la page : [fichier, titre, durée]
+const play=([f,t,d,p])=>`<figure class="vid"><video controls preload="none" playsinline poster="${p||`img/p-${f}.jpg`}" src="videos/${f}.mp4"></video><figcaption>${t}<small>${fmt(d)}</small></figcaption></figure>`;
+// Vidéo sur Drive ou YouTube : [id ou url, titre, sous-titre, image ('' = aucune)]
+const link=([id,t,s,img])=>`<a class="dv" href="${id.startsWith('http')?id:F(id)}" target="_blank" rel="noopener"><div class="th${img?'':' none'}">${img?`<img src="drive/${img}.jpg" alt="" loading="lazy">`:t}</div><span>${t}<small>${s}</small></span></a>`;
+const folder=([id,n,t])=>`<a href="${D(id)}" target="_blank" rel="noopener"><b>${n}</b>${t}</a>`;
+
+$('mosaic').innerHTML=['1SyK-BQK9fUomg-hi5Oya7_6rP60qF35B','1bZjPE_BYHYHqcWtziREg4rytOZ7Cy9al','1IVra3iwMCDy9YYhCz2NzZYKf_8PT-ugi','1Wmd7NpkviJ2_QDDQJZfNhrr46gWdmu0U'].map(i=>`<img src="drive/${i}.jpg" alt="">`).join('');
+
+$('r-une').innerHTML=[['vanille','Vanille de Madagascar, vidéo économie en motion design',33],['rn7','La route nationale 7 à Madagascar, vidéo voyage et carte animée avec l\'appui de l\'IA',61]].map(play).join('');
+$('r-best').innerHTML=[['facecam-2','Publicité facecam sous-titrée',67,'hook.jpg'],['pod-short-1','Short extrait d\'un podcast',68],['insta-foot','Format Instagram foot, version ciné',34]].map(play).join('');
+
+$('r-pubs').innerHTML=[['facecam-1','Pub facecam, accroche et sous-titres',42],['facecam-2','Pub facecam avec appel à l\'action',67],['facecam-nxo','NXO, témoignage du dirigeant',36]].map(play).join('')
+ +[['1SyK-BQK9fUomg-hi5Oya7_6rP60qF35B','Canitime, pub 1','Sur Drive','1SyK-BQK9fUomg-hi5Oya7_6rP60qF35B'],
+   ['1Wmd7NpkviJ2_QDDQJZfNhrr46gWdmu0U','Académie Impulsion, pub 1','Sur Drive','1Wmd7NpkviJ2_QDDQJZfNhrr46gWdmu0U'],
+   ['158K8FImYyEkVUc8wHZSHEsPJi2Cyjhnr','NXO, script 2','Sur Drive','158K8FImYyEkVUc8wHZSHEsPJi2Cyjhnr'],
+   ['1KQJUGmJ1h1K4wmxNkEWUhieFo3JGpO62','Fidelity Tester','Sur Drive','1KQJUGmJ1h1K4wmxNkEWUhieFo3JGpO62'],
+   ['1IVra3iwMCDy9YYhCz2NzZYKf_8PT-ugi','Rosegold','Sur Drive','1IVra3iwMCDy9YYhCz2NzZYKf_8PT-ugi'],
+   ['1tBkzN3xYMcvAPARurzu0hG3pXQMHkksG','Variante d\'accroche (hook)','Sur Drive','1tBkzN3xYMcvAPARurzu0hG3pXQMHkksG']].map(link).join('');
+$('f-pubs').innerHTML=[['1mPhdNAap-v16KFmnLcPnOkLZcFThfLid','10','pubs Canitime'],['1iMig-Fi8s49SNXD8isbagS87AjU53fTB','9','scripts NXO'],['10PbNc_dAgiJVMeDmv_b4mkrYphKpVr0B','5+','pubs Académie Impulsion'],['1Gd_twgrXzA6U5ci1zcHsyW2V6FVRF-uF','3','déclinaisons Black Friday, Noël, Soldes'],['1cBlXBrgjV7LWMizCBsWCuy6wg-ULFMa7','→','toutes les pubs']].map(folder).join('');
+
+$('r-podcast').innerHTML=[['podcast-extrait','Extrait du podcast monté',75],['pod-short-1','Short extrait du podcast',68],['pod-short-punch','Short « punchline » sous-titré',69]].map(play).join('')
+ +[['1r1kFgvTAKi69fW9sZY6it_vf0jmTXXYx','Hook pour la vidéo longue','Sur Drive','1r1kFgvTAKi69fW9sZY6it_vf0jmTXXYx'],
+   ['1UrZ7viNH2cy5hUp3T0d5Xz0fVWfOC5vS','Short extrait 2','Sur Drive','1UrZ7viNH2cy5hUp3T0d5Xz0fVWfOC5vS'],
+   ['1n_LAEmsfNEVEyU3foDAbuSypAk-Tfd_F','Short extrait 3','Sur Drive','1n_LAEmsfNEVEyU3foDAbuSypAk-Tfd_F']].map(link).join('');
+$('f-podcast').innerHTML=[['1ddQEqmO6WVF3W0laKIGcolknOR0V5LS8','→','tous les extraits de podcast']].map(folder).join('');
+
+$('r-courtes').innerHTML=[['1TAxI7IRhoeWPbetb6OSeAvhhgfj5vnJ7','Être visible en 2026','Sur Drive','1TAxI7IRhoeWPbetb6OSeAvhhgfj5vnJ7'],
+   ['1r0Cb405mugZENnkpWMsqAFdEdWqWDhvf','IA contre studio d\'animation','Sur Drive','1r0Cb405mugZENnkpWMsqAFdEdWqWDhvf'],
+   ['1vnwcarMG9NnhdezVlHKJLiLo5mU1wNLX','Monteur IA','Sur Drive','1vnwcarMG9NnhdezVlHKJLiLo5mU1wNLX'],
+   ['1icrzZKFTLslBQt_bmdtPl-yaqDR41Wa4','Short éducatif','Sur Drive','1icrzZKFTLslBQt_bmdtPl-yaqDR41Wa4']].map(link).join('')
+ +[['insta-foot','Template Instagram foot, version ciné',34],['insta-dico','Le dico des ados, version jeu',40]].map(play).join('');
+$('f-courtes').innerHTML=[['1uOXHMsqnZQ9LfTo8YP7ylkgaKdciRyoz','→','toutes les vidéos courtes'],['16_dHdQU1jPm-KfZcD2jXkpdzyGKZi9d4','2','teasers gameplay']].map(folder).join('');
+
+$('r-longues').innerHTML=[['1EdNLwdssUHaH7FZVxCUbKMFDpohjaImC','Vanille de Madagascar, format court économie','Sur Drive','1EdNLwdssUHaH7FZVxCUbKMFDpohjaImC'],
+   ['1-4mD_5xPT7bCxB30w29MIVWWbXnavRdK','La route nationale 7 à Madagascar, carte animée','Sur Drive','1-4mD_5xPT7bCxB30w29MIVWWbXnavRdK'],
+   ['https://youtu.be/EQ-QaPRh5Pw','L\'immigration en Allemagne en 2025','YouTube, chaîne Leonel Konla','yt-EQ-QaPRh5Pw'],
+   ['https://youtu.be/ipmtY57N9k4','Pourquoi le pape François a changé l\'Église','YouTube, chaîne Leonel Konla','yt-ipmtY57N9k4'],
+   ['1ajtSSu_NEhvLAYzrZAHjUJB6ojfUs1VS','NXO, VSL d\'entreprise','Sur Drive','1ajtSSu_NEhvLAYzrZAHjUJB6ojfUs1VS'],
+   ['1KvTfSpsMWeqGgus4y5Skcgoi0-bctJSu','Deadpool VR, actu jeu vidéo','Sur Drive','1n2AqWKMovrd2kTp3dx-zOH1wxqgfy81k'],
+   ['1PWGj3ydqVtbZYSTQHMTwE2CaIOeuWZLo','Reddit, vidéo explicative','Sur Drive','1PWGj3ydqVtbZYSTQHMTwE2CaIOeuWZLo'],
+   ['1ye-1l8pP-HrTXXyYdT7-Y3L86-JT4s0o','Vidéo de présentation d\'entreprise','Sur Drive',''],
+   ['1xALJ85ZJiEu7qlO0O1x0fAJczE0ksesV','Tuto CGDream, générateur d\'images IA','Sur Drive','1xALJ85ZJiEu7qlO0O1x0fAJczE0ksesV'],
+   ['16_CidXIEvXLAVN-7RtjaHxFCn-fBy2kh','Tuto morphing vidéo par IA','Sur Drive','16_CidXIEvXLAVN-7RtjaHxFCn-fBy2kh']].map(link).join('');
+$('f-longues').innerHTML=[['1FxoYkAsOAuazArKPqoJ6tPd6llFWQLRp','→','toutes les vidéos longues'],['1gdPBYNNuYdlrSXkZn_y2B2yE1-YArsiM','3','tutoriels']].map(folder).join('');
+
+const vrx=[['squadron-42','yHU8fjwzrd0','Squadron 42 a ENFIN une date'],['jeux-vr-janvier','O0EtOcWGfCg','4 jeux VR à ne pas rater en janvier'],['guardians-planetfall','iKlC-_9meWs','Guardians Planetfall sur Quest et PC VR'],['geronimo-quest','ZPY5I9YeE6I','GERONIMO arrive sur Quest 3'],['cloverpit-vr','MUpbkuR0iC8','CloverPit arrive en VR'],['payday-aces-high','ghEV1BdRiqE','PAYDAY en VR'],['vr-games-showcase','Fx6NSaxYy8c','VR Games Showcase, 5 annonces'],['out-of-sight-vr','VrNRfVlRMfQ','Out of Sight VR'],['high-on-life-vr','YbPWvG935F4','High On Life arrive en VR'],['game-awards-vr','DLldxOkPUr4','Meilleur jeu VR 2026'],['jeux-vr-decembre','esKauIaTOdI','3 jeux VR à ne pas rater en décembre']];
+$('vrxstrip').innerHTML=vrx.slice(0,6).map(([n,id])=>`<a href="https://youtu.be/${id}" target="_blank" rel="noopener"><img src="img/vrx-${n}.jpg" alt="" loading="lazy"></a>`).join('');
+$('r-anim').innerHTML=[['1rUQ_YI6Ub1wzoGf2Y_WCv7peJQPTF1Sk','Animation promo, drone','Sur Drive','1rUQ_YI6Ub1wzoGf2Y_WCv7peJQPTF1Sk'],
+   ['1wZ77N9hQ1KQ4ygJ1YDUqb_v_LxRLvqdS','Animation promo, VR','Sur Drive','1wZ77N9hQ1KQ4ygJ1YDUqb_v_LxRLvqdS']].map(link).join('')
+ +[['teaser-g1','Teaser robot G1, Animation Robot',20],['event-robot','Réel robot G1 sur salon',24],['event-compil','Compilation d\'événements',42]].map(play).join('');
+
+const gal=[['17JH8AfJZ9eQIHesQxTINU9Kn8YTt-4rb','Bannière web'],['1ox-tbqliDNwjPoJ-0rGbphujTy_PD5tM','Bannière web'],['1WD4ZDyEZB19v7Fe_G8dmafmlQkl-7_lf','Bannière web'],
+ ['1n2AqWKMovrd2kTp3dx-zOH1wxqgfy81k','Miniature YouTube'],['1wGWHF2dqBqc-cuyh65rwzUmHsh2XHx3X','Miniature YouTube'],['1W4Rvoz8j-8sEBi3Zcj0EYwgvduLNATCO','Miniature YouTube'],['1Kwxpj3gZEfN89RrVxbr0PvzEOMv0qrP-','Miniature YouTube'],
+ ['1lOlAgTmCJF8c4kyI-opO1obdM-FFZ-PG','Post LinkedIn'],['1m9FlZw2ne0HipFOugnmeTUDCv3eRO7jN','Post LinkedIn'],['1m_pJn_H8Btase-yGfCB3LZna6TySu5Ah','Post LinkedIn'],['1QT3_e_H5UJZRV5TazW5RN98CY8NIhycK','Post LinkedIn'],
+ ['1DS4RcXyIgC0IMmtYW-MdzZfluYWMN8FJ','Logos'],['1dbW_-r6YGiIb8Xi3n6RlpdRie7cZ0zuy','Logo'],
+ ['1LIS1pr4CGozsry2cv98oze8Q4R3o3t4z','Bannière verticale'],['1V8WRoBhb3ag7iE9pjRs1pK6AXTeVhB52','Bannière verticale'],['1GfFhOLakkuOtpkrhISC8AinShwAtUdAX','Bannière verticale'],
+ ['1-KtoQB0Z3vxEFH4_bkXVzFzHyQ_ChxA9','Slide'],['16ZS_JGHtw8424Idz_5PjRA-dKTEFBVAH','Slide'],['1DRDPKlBK0-KLoSTLLTbD9HxLiwbBreAr','Visuel Instagram']];
+$('gal').innerHTML=gal.map(([id,t])=>`<a href="${F(id)}" target="_blank" rel="noopener"><img src="drive/${id}.jpg" alt="${t}" loading="lazy">${t}</a>`).join('');
+$('f-design').innerHTML=[['13PuzoUN0dJQVm5uSh80pBF4y8ys1S943','→','bannières'],['1JZi9mHG_R9Jm0mD54fp8fBA-DVR2xRrp','→','logos'],['1Sa_3O4KJwIiPFFjh9a0yItTmdezJ_mbJ','→','miniatures'],['1_c842yrUs9juzpQ6wwc2G_hLrwtWElIQ','→','posts']].map(folder).join('');
+
+$('tools').innerHTML=[['Montage vidéo','Adobe Premiere Pro, After Effects, CapCut'],['Graphisme','Photoshop, Illustrator, Canva'],['IA vidéo et image','HeyGen, Higgsfield, CGDream'],['Voix IA','ElevenLabs'],['Assistants IA','Claude, ChatGPT'],['Publication et organisation','YouTube Studio, Google Drive, Google Sheets']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+}
+</script>
+</body>
+</html>
