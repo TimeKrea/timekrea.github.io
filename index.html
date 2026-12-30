@@ -147,7 +147,7 @@ h2{display:flex;align-items:center;gap:14px}h2 svg{flex:none;width:44px;height:4
 
 <section class="band" id="selection"><div class="in">
   <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM19 15l.9 2.300 2.100.7-2.100.8L19 21l-.8-2.200-2.200-.8 2.200-.7z"/></svg>Ma sélection</h2>
-  <p class="intro">Cinq vidéos pour découvrir mon travail : une vidéo économie animée, une vidéo voyage avec carte animée, une publicité, un Short de podcast et un format pour les réseaux.</p>
+  <p class="intro">Six vidéos pour découvrir mon travail : une vidéo économie animée, une vidéo voyage avec carte animée, une vidéo essai sur une série, une publicité, un Short de podcast et un format pour les réseaux.</p>
   <div class="une" id="r-une"></div>
   <div class="best" id="r-best"></div>
 </div></section>
@@ -261,7 +261,7 @@ const folder=([id,n,t])=>`<a href="${D(id)}" target="_blank" rel="noopener"><b>$
 
 $('mosaic').innerHTML=['1SyK-BQK9fUomg-hi5Oya7_6rP60qF35B','1bZjPE_BYHYHqcWtziREg4rytOZ7Cy9al','1IVra3iwMCDy9YYhCz2NzZYKf_8PT-ugi','1Wmd7NpkviJ2_QDDQJZfNhrr46gWdmu0U'].map(i=>`<img src="drive/${i}.jpg" alt="">`).join('');
 
-$('r-une').innerHTML=[['vanille','Vanille de Madagascar, vidéo économie en motion design',33],['rn7','La route nationale 7 à Madagascar, vidéo voyage et carte animée avec l\'appui de l\'IA',61]].map(play).join('');
+$('r-une').innerHTML=[['vanille','Vanille de Madagascar, vidéo économie en motion design',33],['rn7','La route nationale 7 à Madagascar, vidéo voyage et carte animée avec l\'appui de l\'IA',61],['got','Game of Thrones, vidéo essai avec textes animés',51]].map(play).join('');
 $('r-best').innerHTML=[['facecam-2','Publicité facecam sous-titrée',67,'hook.jpg'],['pod-short-1','Short extrait d\'un podcast',68],['insta-foot','Format Instagram foot, version ciné',34]].map(play).join('');
 
 $('r-pubs').innerHTML=[['facecam-1','Pub facecam, accroche et sous-titres',42],['facecam-2','Pub facecam avec appel à l\'action',67],['facecam-nxo','NXO, témoignage du dirigeant',36]].map(play).join('')
@@ -288,6 +288,7 @@ $('f-courtes').innerHTML=[['1uOXHMsqnZQ9LfTo8YP7ylkgaKdciRyoz','→','toutes les
 
 $('r-longues').innerHTML=[['1EdNLwdssUHaH7FZVxCUbKMFDpohjaImC','Vanille de Madagascar, format court économie','Sur Drive','1EdNLwdssUHaH7FZVxCUbKMFDpohjaImC'],
    ['1-4mD_5xPT7bCxB30w29MIVWWbXnavRdK','La route nationale 7 à Madagascar, carte animée','Sur Drive','1-4mD_5xPT7bCxB30w29MIVWWbXnavRdK'],
+   ['1hdoUHJniaOMZh27lb2WpJ_SL_PLGACjM','Game of Thrones, vidéo essai avec textes animés','Sur Drive','1hdoUHJniaOMZh27lb2WpJ_SL_PLGACjM'],
    ['https://youtu.be/EQ-QaPRh5Pw','L\'immigration en Allemagne en 2025','YouTube, chaîne Leonel Konla','yt-EQ-QaPRh5Pw'],
    ['https://youtu.be/ipmtY57N9k4','Pourquoi le pape François a changé l\'Église','YouTube, chaîne Leonel Konla','yt-ipmtY57N9k4'],
    ['1ajtSSu_NEhvLAYzrZAHjUJB6ojfUs1VS','NXO, VSL d\'entreprise','Sur Drive','1ajtSSu_NEhvLAYzrZAHjUJB6ojfUs1VS'],
